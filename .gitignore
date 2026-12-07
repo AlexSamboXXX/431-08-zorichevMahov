@@ -13,3 +13,6 @@
 .externalNativeBuild
 .cxx
 local.properties
+/Delivery/build/
+/Delivery/.gradle/
+/Delivery/.idea/
