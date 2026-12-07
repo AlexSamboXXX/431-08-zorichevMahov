@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="#F5F5F5">
+
+    <!-- Экран вывода результата -->
+    <TextView
+        android:id="@+id/tvResult"
+        android:layout_width="match_parent"
+        android:layout_height="100dp"
+        android:gravity="end|bottom"
+        android:text="0"
+        android:textSize="40sp"
+        android:textStyle="bold"
+        android:textColor="#333333"
+        android:padding="8dp"
+        android:background="#FFFFFF"
+        android:layout_marginBottom="16dp"/>
+
+    <!-- Поля ввода -->
+    <EditText
+        android:id="@+id/etNum1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Число 1"
+        android:inputType="numberDecimal|numberSigned"
+        android:textSize="20sp"
+        android:layout_marginBottom="8dp"/>
+
+    <EditText
+        android:id="@+id/etNum2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Число 2 (для степени/корня/факториала не нужно)"
+        android:inputType="numberDecimal|numberSigned"
+        android:textSize="20sp"
+        android:layout_marginBottom="16dp"/>
+
+    <!-- Кнопки операций (Сетка) -->
+    <GridLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:columnCount="4"
+        android:rowCount="4">
+
+        <Button android:id="@+id/btnAdd" android:text="+" android:onClick="onOperationClick" android:layout_columnWeight="1" android:layout_rowWeight="1"/>
+        <Button android:id="@+id/btnSub" android:text="-" android:onClick="onOperationClick" android:layout_columnWeight="1" android:layout_rowWeight="1"/>
+        <Button android:id="@+id/btnMul" android:text="*" android:onClick="onOperationClick" android:layout_columnWeight="1" android:layout_rowWeight="1"/>
+        <Button android:id="@+id/btnDiv" android:text="/" android:onClick="onOperationClick" android:layout_columnWeight="1" android:layout_rowWeight="1"/>
+
+        <Button android:id="@+id/btnPow" android:text="x^y" android:onClick="onOperationClick" android:layout_columnWeight="1" android:layout_rowWeight="1"/>
+        <Button android:id="@+id/btnSqrt" android:text="√" android:onClick="onOperationClick" android:layout_columnWeight="1" android:layout_rowWeight="1"/>
+        <Button android:id="@+id/btnFact" android:text="n!" android:onClick="onOperationClick" android:layout_columnWeight="1" android:layout_rowWeight="1"/>
+        <Button android:id="@+id/btnClear" android:text="C" android:onClick="onOperationClick" android:layout_columnWeight="1" android:layout_rowWeight="1"/>
+
+        <Button android:id="@+id/btnMemSave" android:text="В память" android:onClick="onOperationClick" android:layout_columnWeight="1" android:layout_rowWeight="1" android:layout_columnSpan="2"/>
+        <Button android:id="@+id/btnMemShow" android:text="История" android:onClick="onOperationClick" android:layout_columnWeight="1" android:layout_rowWeight="1" android:layout_columnSpan="2"/>
+
+    </GridLayout>
+
+</LinearLayout>

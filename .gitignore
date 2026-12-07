@@ -13,6 +13,11 @@
 .externalNativeBuild
 .cxx
 local.properties
+!доставка
 /Delivery/build/
 /Delivery/.gradle/
 /Delivery/.idea/
+!калькулятор
+/Calculator/build/
+/Calculator/.gradle/
+/Calculator/.idea/
